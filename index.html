@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Davide Andaloro — Portfolio web</title>
+<meta name="description" content="Ciao, sono Davide. Imparo costruendo. Ho scritto il mio primo HTML a 9 anni, a scuola studio C e JavaScript. Portfolio con NovaPage, Faro e Aurora in Valtellina.">
+<meta name="author" content="Davide Andaloro">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F3EFE5">
+<meta name="color-scheme" content="light">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Davide Andaloro">
+<meta property="og:title" content="Davide Andaloro — Portfolio web">
+<meta property="og:description" content="Ciao, sono Davide. Imparo costruendo. Ho scritto il mio primo HTML a 9 anni, a scuola studio C e JavaScript: tre progetti e cosa ho imparato.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Davide Andaloro, portfolio web">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="me" href="https://github.com/Danda-py">
+
+<link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/source-serif-4-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/projects/novapage-800.webp" imagesrcset="assets/projects/novapage-800.webp 800w, assets/projects/novapage.webp 1600w" imagesizes="(max-width: 900px) 90vw, 420px" fetchpriority="high">
+
+<link rel="stylesheet" href="styles.css">
+<script>
+  document.documentElement.classList.add("is-loading");
+  window.setTimeout(function () {
+    var loader = document.getElementById("loader");
+    if (loader) loader.classList.add("is-done");
+    document.documentElement.classList.remove("is-loading");
+    if (window.location.hash) {
+      var target = document.querySelector(window.location.hash);
+      if (target) {
+        var top = target.getBoundingClientRect().top + window.pageYOffset - 80;
+        window.scrollTo(0, Math.max(0, top));
+      }
+    }
+  }, 3400);
+</script>
+<noscript>
+<style>
+  .loader { display: none; }
+  html.is-loading, html.is-loading body { overflow: auto; }
+</style>
+</noscript>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <p class="loader-name">Davide Andaloro</p>
+    <p class="loader-title">
+      <span class="loader-line"><span>Welcome to</span></span>
+      <span class="loader-line"><span>my portfolio<span class="loader-dot">.</span></span></span>
+    </p>
+    <div class="loader-meta"><span>HTML</span><span>CSS</span><span>JS</span></div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+
+<a class="skip-link" href="#lavori">Salta ai progetti</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top">Davide Andaloro <span>portfolio</span></a>
+    <nav class="nav" aria-label="Sezioni">
+      <a href="#lavori">Lavori</a>
+      <a href="#chi-sono">Chi sono</a>
+      <a href="#imparando">Sto imparando</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+    <a class="github" href="https://github.com/Danda-py" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Portfolio / 2026</p>
+      <h1 id="hero-title">Ciao, sono Davide. <span class="h1-em">Imparo costruendo.</span></h1>
+      <p class="hero-sub">Ho scritto il mio primo HTML a 9&nbsp;anni. <span class="scribble-wrap">E sto ancora imparando<svg class="scribble" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8C58 2 118 10 178 5S262 3 298 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>.</p>
+      <p class="hero-lede">A scuola studio C e JavaScript. Fuori costruisco siti e strumenti, quasi sempre con l'AI accanto: la uso per scrivere, correggere e capire, poi rileggo e sistemo. Mi interessa il codice, la manutenzione, il design e come un prodotto si racconta.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#lavori">Guarda i progetti</a>
+        <a class="link" href="https://github.com/Danda-py" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="link" href="mailto:davideandaloro.3410@gmail.com">Scrivimi <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-label="Anteprime dei progetti NovaPage e Faro">
+      <figure class="hero-shot hero-shot--a">
+        <img src="assets/projects/novapage-800.webp" srcset="assets/projects/novapage-800.webp 800w, assets/projects/novapage.webp 1600w" sizes="(max-width: 900px) 90vw, 420px" width="1600" height="1000" alt="Homepage di NovaPage con la chat e l'anteprima della landing page" fetchpriority="high">
+        <figcaption>NovaPage / 2026</figcaption>
+      </figure>
+      <figure class="hero-shot hero-shot--b">
+        <img src="assets/projects/faro-800.webp" srcset="assets/projects/faro-800.webp 800w, assets/projects/faro.webp 1600w" sizes="(max-width: 900px) 80vw, 360px" width="1600" height="1000" alt="Schermata di accesso di Faro, workspace per repository GitHub">
+        <figcaption>Faro / 2026</figcaption>
+      </figure>
+      <p class="hero-note">tre progetti, molto codice</p>
+    </div>
+  </section>
+
+  <!-- ================= LAVORI ================= -->
+  <section class="work wrap" id="lavori" aria-labelledby="work-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Lavori</p>
+        <h2 id="work-title">Tre cose che ho costruito, <em>ognuna a modo suo.</em></h2>
+      </div>
+      <p class="section-note">Non sono demo: sono online. NovaPage è un esperimento che ho lasciato lì, Faro lo uso io ogni giorno, Aurora la usa il B&amp;B con i suoi ospiti. Dietro c'è codice mio, l'AI come strumento e molta documentazione.</p>
+    </div>
+
+    <article class="project">
+      <div class="project-copy">
+        <p class="project-meta">01 / 2026 / esperimento</p>
+        <h3>NovaPage</h3>
+        <p class="project-deck">Una landing page che si scrive in chat.</p>
+        <p>Volevo capire se si poteva costruire una pagina web semplicemente descrivendo un'attività in chat. Ho usato Next.js, Gemini e un database Postgres. La parte che mi ha fatto impazzire non è stata far parlare l'AI: è stata tenere la pagina modificabile senza rompere il resto.</p>
+        <p>Ho scoperto che un modello dati chiuso è più facile da correggere di HTML libero. E che ogni pagina generata ha un costo, anche quando non lo vedi. Non lo uso più: mi serviva per capire come funziona un prodotto che si genera da solo.</p>
+        <p class="learned"><span>Cosa ho imparato</span>Che una chat è comoda, ma è il modello dati che tiene in piedi il progetto.</p>
+        <p class="project-links"><a href="https://novapage-tawny.vercel.app/" target="_blank" rel="noopener">Sito <span aria-hidden="true">↗</span></a><a href="https://github.com/Danda-py/NovaPage" target="_blank" rel="noopener">Codice <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <figure class="project-media">
+        <img src="assets/projects/novapage-800.webp" srcset="assets/projects/novapage-800.webp 800w, assets/projects/novapage.webp 1600w" sizes="(max-width: 900px) 100vw, 560px" width="1600" height="1000" alt="Homepage di NovaPage con la chat e una landing page generata" loading="lazy" decoding="async">
+      </figure>
+    </article>
+
+    <article class="project project--flip">
+      <div class="project-copy">
+        <p class="project-meta">02 / 2026 / uso personale</p>
+        <h3>Faro</h3>
+        <p class="project-deck">Un posto solo per tutti i repository.</p>
+        <p>Faro è nato da un problema mio: troppi account GitHub e troppi cloni locali. Ho fatto un portale che legge i repository, apre i file e salva ogni modifica come commit. Lo uso io, ogni giorno.</p>
+        <p>Qui ho scoperto che un token GitHub dura otto ore. Senza refresh token il progetto non sarebbe durato: ho dovuto capire come funziona l'autenticazione, e a non cancellare niente senza una conferma.</p>
+        <p class="learned"><span>Cosa ho imparato</span>Che l'autenticazione è più complicata di quello che pensavo, e che una cancellazione automatica va sempre confermata.</p>
+        <p class="project-links"><a href="https://faro-git.vercel.app/" target="_blank" rel="noopener">Sito <span aria-hidden="true">↗</span></a><a href="https://github.com/Danda-py/faro" target="_blank" rel="noopener">Codice <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <figure class="project-media">
+        <img src="assets/projects/faro-800.webp" srcset="assets/projects/faro-800.webp 800w, assets/projects/faro.webp 1600w" sizes="(max-width: 900px) 100vw, 560px" width="1600" height="1000" alt="Schermata di accesso di Faro, workspace per repository GitHub" loading="lazy" decoding="async">
+      </figure>
+    </article>
+
+    <article class="project">
+      <div class="project-copy">
+        <p class="project-meta">03 / 2026 / guida ospiti</p>
+        <h3>Aurora in Valtellina</h3>
+        <p class="project-deck">La guida ospiti che il B&amp;B dà ai suoi ospiti.</p>
+        <p>Casa Aurora è un B&amp;B a Morbegno, e questa è la guida che dà ai suoi ospiti. La usano davvero: aprono il link personale della prenotazione, fanno il check-in con i documenti di tutti, e dopo la conferma dell'host si attivano porta e Wi-Fi.</p>
+        <p>È una PWA: si apre dal telefono come un'app, senza installarla. Dentro c'è dove mangiare, i bar e le botteghe, i sentieri, come muoversi, farmacie e numeri utili, il Wi-Fi con il QR e la chat con Nino. Dietro c'è il gestionale: camere, arrivi e partenze, tassa di soggiorno.</p>
+        <p class="learned"><span>Cosa ho imparato</span>Che una guida per gli ospiti deve rispondere a chi è appena arrivato, non a chi guarda il sito.</p>
+        <p class="project-links"><a href="https://casa-aurora-in-valtellina.vercel.app/" target="_blank" rel="noopener">Sito <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <figure class="project-media">
+        <img src="assets/projects/aurora-800.webp" srcset="assets/projects/aurora-800.webp 800w, assets/projects/aurora.webp 1600w" sizes="(max-width: 900px) 100vw, 560px" width="1200" height="1000" alt="Guida ospiti di Casa Aurora in Valtellina con l'accesso alla prenotazione" loading="lazy" decoding="async">
+      </figure>
+    </article>
+
+    <aside class="other" aria-labelledby="other-title">
+      <p class="eyebrow" id="other-title">Altri esperimenti</p>
+      <a href="https://github.com/Danda-py/muta" target="_blank" rel="noopener"><span>MUTA</span>Convertitore di file locale, Electron<b aria-hidden="true">↗</b></a>
+      <div class="other-row"><span>HackForge</span>Assistente desktop per OpenCore, Electron + React</div>
+    </aside>
+  </section>
+
+  <!-- ================= CHI SONO ================= -->
+  <section class="about wrap" id="chi-sono" aria-labelledby="about-title">
+    <div class="about-grid">
+      <div class="about-head">
+        <p class="eyebrow">Chi sono</p>
+        <h2 id="about-title">Sto ancora imparando. <em>E mi piace.</em></h2>
+      </div>
+      <div class="about-body">
+        <p class="about-big">Ho iniziato a 9 anni, copiando HTML per fare una pagina. Non sapevo cosa fosse il CSS.</p>
+        <p>Da allora ho fatto pagine, cambiato idee e ricominciato. A scuola studio C e JavaScript; fuori costruisco siti e strumenti con l'AI accanto. Ho scoperto che il web non è solo far comparire una pagina: è struttura del codice, manutenzione, design, e anche capire come si racconta e si vende un prodotto.</p>
+        <p>Uso l'AI per scrivere, correggere e capire meglio, poi rileggo tutto e provo. Preferisco chiedere una cosa piuttosto che fingere di saperla. Se c'è un posto dove si costruisce sul serio, mi piacerebbe esserci.</p>
+
+        <ul class="timeline" aria-label="Qualche tappa">
+          <li><span>9 anni</span>Primo HTML, senza CSS</li>
+          <li><span>2024</span>Primo repository su GitHub</li>
+          <li><span>oggi</span>C e JavaScript a scuola, Next.js fuori</li>
+          <li><span>prossimo</span>Manutenzione, design, prodotto</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COSA STO IMPARANDO ================= -->
+  <section class="learning wrap" id="imparando" aria-labelledby="learning-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Cosa sto imparando</p>
+        <h2 id="learning-title">Le cose che voglio fare meglio.</h2>
+      </div>
+      <p class="section-note">Non è una lista di competenze. È quello che mi interessa imparare adesso.</p>
+    </div>
+
+    <div class="learning-grid">
+      <div>
+        <span>01</span>
+        <h3>Struttura del codice</h3>
+        <p>Scrivere cose che si possano rileggere tra sei mesi, non solo che funzionino oggi.</p>
+      </div>
+      <div>
+        <span>02</span>
+        <h3>Manutenzione</h3>
+        <p>Aggiornare un progetto senza rompere quello che già funziona. Mi interessa più di iniziarlo.</p>
+      </div>
+      <div>
+        <span>03</span>
+        <h3>Design</h3>
+        <p>Gerarchia, spazio, tipografia. Sto imparando a togliere, non ad aggiungere.</p>
+      </div>
+      <div>
+        <span>04</span>
+        <h3>Prodotto</h3>
+        <p>Come si racconta e si vende una cosa che hai fatto. Non basta che funzioni.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATTI ================= -->
+  <section class="contact wrap" id="contatti" aria-labelledby="contact-title">
+    <p class="eyebrow">Contatti</p>
+    <h2 id="contact-title">Se vuoi darmi un consiglio, <em>o parlare di web.</em></h2>
+    <p>Non ho un form. Questa è la mia email: rispondo io.</p>
+    <p class="mail-row">
+      <a class="mail" href="mailto:davideandaloro.3410@gmail.com?subject=Portfolio">davideandaloro.3410@gmail.com</a>
+      <button class="copy" type="button" id="copy-mail" data-mail="davideandaloro.3410@gmail.com" aria-live="polite">Copia</button>
+    </p>
+    <p class="contact-links"><a href="https://github.com/Danda-py" target="_blank" rel="noopener">github.com/Danda-py <span aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> Valtellina, Italia</p>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p>HTML, CSS e un po' di AI. Sto ancora imparando.</p>
+    <p>© 2026 Davide Andaloro</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Davide Andaloro",
+    "description": "Studente appassionato di web. A scuola studia C e JavaScript; costruisce siti e strumenti con l'aiuto dell'AI.",
+    "sameAs": ["https://github.com/Danda-py"],
+    "knowsAbout": ["C", "JavaScript", "HTML", "CSS", "TypeScript", "Next.js", "React", "PostgreSQL"]
+  }
+}
+</script>
+
+<script src="app.js" defer></script>
+</body>
+</html>
