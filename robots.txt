@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://andalorodavide.pages.dev/sitemap.xml
