@@ -90,7 +90,7 @@
       <p class="eyebrow">Portfolio / 2026</p>
       <h1 id="hero-title">Ciao, sono Davide. <span class="h1-em">Imparo costruendo.</span></h1>
       <p class="hero-sub">Ho scritto il mio primo HTML a 9&nbsp;anni. <span class="scribble-wrap">E sto ancora imparando<svg class="scribble" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8C58 2 118 10 178 5S262 3 298 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>.</p>
-      <p class="hero-lede">A scuola studio C e JavaScript. Fuori costruisco siti e strumenti, quasi sempre con l'AI accanto: la uso per scrivere, correggere e capire, poi rileggo e sistemo. Mi interessa il codice, la manutenzione, il design e come un prodotto si racconta.</p>
+      <p class="hero-lede">Ora costruisco soprattutto con Next.js e TypeScript: siti per attività reali, una guida che il B&amp;B usa ogni giorno, strumenti che mi servono. Non mi basta che funzioni: voglio sapere perché funziona.</p>
       <div class="hero-actions">
         <a class="btn" href="#lavori">Guarda i progetti</a>
         <a class="link" href="https://github.com/Danda-py" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -169,7 +169,7 @@
     <aside class="other" aria-labelledby="other-title">
       <p class="eyebrow" id="other-title">Altri esperimenti</p>
       <a href="https://github.com/Danda-py/muta" target="_blank" rel="noopener"><span>MUTA</span>Convertitore di file locale, Electron<b aria-hidden="true">↗</b></a>
-      <div class="other-row"><span>HackForge</span>Assistente desktop per OpenCore, Electron + React</div>
+      <a href="https://github.com/Danda-py/HackForge" target="_blank" rel="noopener"><span>HackForge</span>Assistente desktop per OpenCore, Electron + React<b aria-hidden="true">↗</b></a>
     </aside>
   </section>
 
@@ -178,18 +178,30 @@
     <div class="about-grid">
       <div class="about-head">
         <p class="eyebrow">Chi sono</p>
-        <h2 id="about-title">Sto ancora imparando. <em>E mi piace.</em></h2>
+        <h2 id="about-title">Del codice mi interessa <em>il dopo.</em></h2>
       </div>
       <div class="about-body">
-        <p class="about-big">Ho iniziato a 9 anni, copiando HTML per fare una pagina. Non sapevo cosa fosse il CSS.</p>
-        <p>Da allora ho fatto pagine, cambiato idee e ricominciato. A scuola studio C e JavaScript; fuori costruisco siti e strumenti con l'AI accanto. Ho scoperto che il web non è solo far comparire una pagina: è struttura del codice, manutenzione, design, e anche capire come si racconta e si vende un prodotto.</p>
-        <p>Uso l'AI per scrivere, correggere e capire meglio, poi rileggo tutto e provo. Preferisco chiedere una cosa piuttosto che fingere di saperla. Se c'è un posto dove si costruisce sul serio, mi piacerebbe esserci.</p>
+        <p class="about-big">A scuola studio C e JavaScript. Fuori costruisco siti e strumenti, e ho scoperto che il web non finisce quando la pagina compare.</p>
+        <p>Quello che resta è la parte che mi interessa di più: il codice che si può rileggere, le cose che continuano a funzionare, il modo in cui un prodotto si racconta. Ho fatto pagine, cambiato idee e ricominciato più volte; è ancora la parte che mi diverte.</p>
+        <p>Uso l'AI per scrivere, correggere e capire meglio, poi rileggo tutto e provo. Nei progetti più complessi lavoro con agent AI: apro un terminale, faccio leggere il repository a Claude Code, gli chiedo una modifica e controllo il diff riga per riga prima di tenerla. Preferisco chiedere una cosa piuttosto che fingere di saperla: se c'è un posto dove si costruisce sul serio, mi piacerebbe esserci.</p>
+
+        <figure class="terminal" aria-label="Esempio di sessione con un agente AI nel terminale">
+          <div class="terminal-bar" aria-hidden="true">
+            <span class="terminal-dots"><i></i><i></i><i></i></span>
+            <span class="terminal-title">claude — ~/progetti/aurora</span>
+          </div>
+          <pre class="terminal-body"><code><span class="t-cmd">$ claude</span>
+<span class="t-muted">&gt; leggi il repository e aggiungi il filtro per lingua</span>
+<span class="t-ok">✓</span> 12 file letti
+<span class="t-ok">✓</span> modifica proposta: <span class="t-file">src/i18n.ts</span>
+<span class="t-prompt">controlla il diff prima di applicare</span> <span class="t-caret" aria-hidden="true">▍</span></code></pre>
+          <figcaption>Un terminale, non una bacchetta magica: l'agente propone, io leggo e decido.</figcaption>
+        </figure>
 
         <ul class="timeline" aria-label="Qualche tappa">
-          <li><span>9 anni</span>Primo HTML, senza CSS</li>
           <li><span>2024</span>Primo repository su GitHub</li>
-          <li><span>oggi</span>C e JavaScript a scuola, Next.js fuori</li>
-          <li><span>prossimo</span>Manutenzione, design, prodotto</li>
+          <li><span>oggi</span>Next.js e TypeScript, un po' di design</li>
+          <li><span>prossimo</span>Manutenzione, prodotto, meno cose ma fatte meglio</li>
         </ul>
       </div>
     </div>
